@@ -36,6 +36,7 @@ This list is organized based on the following category, and try to cover as many
 | Portfolio | Zerion  | https://zerion.io/ ||
 | Portfolio | Nansen Portfolio | https://portfolio.nansen.ai/ ||
 | DeFi | DefiLlama | https://defillama.com/ ||
+| DeFi | HypeBasis | https://hypebasis.io/market-history | Hourly Hyperliquid market data in CSV format |
 | NFT | NFTEye | https://nfteye.io/ ||
 | NFT | NFTNerds | https://nftnerds.ai/ ||
 | Layer2 | L2fees | https://l2fees.info/ ||
